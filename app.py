@@ -7,6 +7,9 @@ bebida_suco = Bebida("Melancia", 5.0, "Grande")
 prato_bife = Prato("Bife", 20.0, "Filé mignon")
 
 def main():
+    
+    prato_bife.aplicar_desconto()
+    bebida_suco.aplicar_desconto()
     restaurante_praca.adicionar_item_cardapio(bebida_suco)
     restaurante_praca.adicionar_item_cardapio(prato_bife)
     restaurante_praca.listar_cardapio

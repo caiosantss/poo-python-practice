@@ -51,5 +51,5 @@ class Restaurante:
         """Este método é read-only."""
         print(f"Cardapio do restaurante {self._nome}:")
         for i, item in enumerate(self._cardapio):
-            print(f'{i+1}. {item._nome}')
+            print(f'{i+1}. Prato: {item._nome} - Preço: {item._preco}')
         
